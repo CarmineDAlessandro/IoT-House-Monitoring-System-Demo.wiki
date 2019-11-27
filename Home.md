@@ -17,5 +17,5 @@ The system is made by 2 main parts: the board and the cloud. More in detail you 
 - The service [IFTTT](https://ifttt.com/)
 - The message app [Telegram](https://telegram.org/)
 
-Overall this is the schema of the application.
+Make sure you have an IFTTT and ThingSpeak account, the Telegram App and have downloaded the Arduino IDE. Overall this is the schema of the application.
 ![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/application_schema.png)
