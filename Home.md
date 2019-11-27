@@ -50,10 +50,10 @@ Arduino | red LED
 pin 9 | (through resistor) positive pole
 GND | negative pole
 
-![led circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/led_circuit.jpg)
+![led circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/led_circuit.JPG)
 ## DHT22 circuit
 In the image below there is the circuit for the DHT22 sensor. Like in the image, use the pin 2 for data. No change needs to be done.
-![dht22 circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/dht_circuit.jpg)
+![dht22 circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/dht_circuit.JPG)
 ## OLED display circuit
 The image below contains the circuit to connect the OLED display. Do not use the A4 and A5 pins to for the communication to the display. Instead:
 
@@ -64,4 +64,4 @@ GND | GND
 SCL | SCL
 SDA | SDA
 
-![OLED circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/oled_circuit.jpg)
+![OLED circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/oled_circuit.JPG)
