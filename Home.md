@@ -65,3 +65,11 @@ SCL | SCL
 SDA | SDA
 
 ![OLED circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/oled_circuit.JPG)
+## Light sensor circuit
+Here it is the circuit for the light sensor. In the image the green cable connects the sensor with the pin A0. In the project the pin A1 was used instead.
+
+Arduino | Light sensor
+------------ | -------------
+A1 | green cable
+
+![light sensor circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/photoresistor_circuit.JPG)
