@@ -19,3 +19,20 @@ The system is made by 2 main parts: the board and the cloud. More in detail you 
 
 Make sure you have an IFTTT and ThingSpeak account, the Telegram App and have downloaded the Arduino IDE. Overall this is the schema of the application.
 ![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/application_schema.png)
+# DIY
+In this section there are instruction about the actual implementation of the project. You will be guided through the implementation of the hardware and the setup of the software.
+## The hardware
+If you want to do the project in the same way I did it, make sure you have:
+- 1 Arduino Uno WiDi REV2
+- 1 Breadboard
+- 1 DHT22 sensor
+- 1 Light sensor 
+- 1 Gas sensor
+- 1 red LED
+- 1 green LED
+- 2 220 Ohm resistors
+- 1 1000 Ohm resistor
+- 1 OLED display 128x64 I2C
+- 1 button
+- jumper cables
+- [Arduino IDE](https://www.arduino.cc/en/main/software) correctly installed
