@@ -26,7 +26,7 @@ If you want to do the project in the same way I did it, make sure you have:
 - 1 Arduino Uno WiDi REV2
 - 1 Breadboard
 - 1 DHT22 sensor
-- 1 Light sensor 
+- 1 Light sensor LDR
 - 1 Gas sensor
 - 1 red LED
 - 1 green LED
