@@ -70,6 +70,14 @@ Here it is the circuit for the light sensor. In the image the green cable connec
 
 Arduino | Light sensor
 ------------ | -------------
-A1 | green cable
+pin A1 | green cable
 
 ![light sensor circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/photoresistor_circuit.JPG)
+## Button circuit
+You have to connect the button like in the example below with the only difference that the yellow cable must be connected with the pin 3 (instead of 2).
+
+Arduino | Button
+------------ | -------------
+pin 3 | yellow cable
+
+![button circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/button_circuit.JPG)
