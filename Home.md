@@ -34,5 +34,5 @@ If you want to do the project in the same way I did it, make sure you have:
 - 1 1000 Ohm resistor
 - 1 OLED display 128x64 I2C
 - 1 button
-- jumper cables
+- Jumper cables
 - [Arduino IDE](https://www.arduino.cc/en/main/software) correctly installed
