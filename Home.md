@@ -1,1 +1,10 @@
-Welcome to the IoT-House-Monitoring-System-Demo wiki!
+This project was made for the class of Laboratory of IoT. The official material of the class was the Arduino Uno Wifi Rev2 board and other sensors and actuators. The project is made by 2 main parts: the board and the cloud. In this document there will be first a description of the functionalities offered by the system to the end user, then a practical guide about the implementation of the project.
+
+# How the system works
+The board has 3 sensors monitoring 4 environmental parameters (humidity, temperature, light, gas), 3 actuators (display, 2 LEDs) and 1 button. The system automatically collects the data from the environment and displays it while the 2 LEDs are turned off. It is possible to press the button for a short amount of time to turn on the leds.
+### Wait mode - The user is at home
+If the red LED turns on while the green is turned off, the system is in wait mode. In this mode it is not sending data to the cloud because the user is at home, so there is no need for monitoring. To activate the monitoring mode press and hold the button for 3 seconds.
+### Monitoring mode - The user is away
+If the green LED turns on while the red is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode pressing and holding the button for 3 seconds.
+### Alerts
+If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
