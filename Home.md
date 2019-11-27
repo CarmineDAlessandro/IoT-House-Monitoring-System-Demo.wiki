@@ -9,3 +9,12 @@ If the green LED turns on while the red is turned off, the system is in monitori
 ### Alerts
 If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
 ![Diagram](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/state_diagram.png)
+# Technologies involved
+The system is made by 2 main parts: the board and the cloud. More in detail you need:
+- The IDE used to develop the project, [Arduino IDE](https://www.arduino.cc/en/main/software)
+- The board [Arduino Uno WiDi REV2](https://store.arduino.cc/arduino-uno-wifi-rev2)
+- The cloud chosen for the project, [ThingSpeak](https://thingspeak.com/)
+- The service [IFTTT](https://ifttt.com/)
+- The message app [Telegram](https://telegram.org/)
+Overall this is the schema of the application.
+![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/application_schema.png)
