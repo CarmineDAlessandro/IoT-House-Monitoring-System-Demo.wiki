@@ -30,8 +30,8 @@ If you want to do the project in the same way I did it, make sure you have:
 - 1 Gas sensor
 - 1 red LED
 - 1 green LED
-- 3 220 Ohm resistors
-- 1 1000 Ohm resistor
+- 2 220 Ohm resistors
+- 2 1000 Ohm resistor
 - 1 OLED display 128x64 I2C
 - 1 button
 - Jumper cables
