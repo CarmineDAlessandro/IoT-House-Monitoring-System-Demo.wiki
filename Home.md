@@ -36,3 +36,32 @@ If you want to do the project in the same way I did it, make sure you have:
 - 1 button
 - Jumper cables
 - [Arduino IDE](https://www.arduino.cc/en/main/software) correctly installed
+
+## LED circuit
+The image below shows how to make the circuit for a led. It is necessary to make 2 different circuits like this one for the 2 LEDs. Connect the green led to the pin 8 and the red led to the pin 9.
+
+Arduino | green LED
+------------ | -------------
+pin 8 | (through resistor) positive pole
+GND | negative pole
+
+Arduino | red LED
+------------ | -------------
+pin 9 | (through resistor) positive pole
+GND | negative pole
+
+![led circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/led_circuit.jpg)
+## DHT22 circuit
+In the image below there is the circuit for the DHT22 sensor. Like in the image, use the pin 2 for data. No change needs to be done.
+![dht22 circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/dht_circuit.jpg)
+## OLED display circuit
+The image below contains the circuit to connect the OLED display. Do not use the A4 and A5 pins to for the communication to the display. Instead:
+
+Arduino | OLED display
+------------ | -------------
+5V | VCC
+GND | GND
+SCL | SCL
+SDA | SDA
+
+![OLED circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/oled_circuit.jpg)
