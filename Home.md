@@ -8,3 +8,4 @@ If the red LED turns on while the green is turned off, the system is in wait mod
 If the green LED turns on while the red is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode pressing and holding the button for 3 seconds.
 ### Alerts
 If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
+![Diagram](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/state_diagram.png)
