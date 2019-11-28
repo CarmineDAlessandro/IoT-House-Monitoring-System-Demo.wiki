@@ -37,7 +37,7 @@ If you want to do the project in the same way I did it, make sure you have:
 - Jumper cables
 - [Arduino IDE](https://www.arduino.cc/en/main/software) correctly installed
 
-## LED circuit
+### LED circuit
 The image below shows how to make the circuit for a led. It is necessary to make 2 different circuits for the 2 LEDs. Connect the green led to the pin 8 and the red led to the pin 9.
 
 Arduino | green LED
@@ -51,10 +51,10 @@ pin 9 | (through resistor) positive pole
 GND | negative pole
 
 ![led circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/led_circuit.JPG)
-## DHT22 circuit
+### DHT22 circuit
 In the image below there is the circuit for the DHT22 sensor. Like in the image, use the pin 2 for data. No change needs to be done.
 ![dht22 circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/dht_circuit.JPG)
-## OLED display circuit
+### OLED display circuit
 The image below contains the circuit to connect the OLED display. Do not use the A4 and A5 pins to for the communication to the display. Instead:
 
 Arduino | OLED display
@@ -65,7 +65,7 @@ SCL | SCL
 SDA | SDA
 
 ![OLED circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/oled_circuit.JPG)
-## Light sensor circuit
+### Light sensor circuit
 Here it is the circuit for the light sensor. In the image the green cable connects the sensor with the pin A0. In the project the pin A1 was used instead.
 
 Arduino | Light sensor
@@ -73,7 +73,7 @@ Arduino | Light sensor
 pin A1 | green cable
 
 ![light sensor circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/photoresistor_circuit.JPG)
-## Button circuit
+### Button circuit
 You have to connect the button like in the example below with the only difference that the yellow cable must be connected with the pin 3 (instead of 2).
 
 Arduino | Button
@@ -81,7 +81,7 @@ Arduino | Button
 pin 3 | yellow cable
 
 ![button circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/button_circuit.JPG)
-## MQ2 gas sensor circuit
+### MQ2 gas sensor circuit
 Here it is the circuit for the gas sensor. In the image the purple cable connects the sensor with the pin A5. In the project the pin A2 was used instead.
 
 Arduino | MQ2 gas sensor
@@ -89,3 +89,10 @@ Arduino | MQ2 gas sensor
 pin A2 | purple cable
 
 ![MQ2 sensor circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/mq2_circuit.JPG)
+
+### Overall hardware system
+![overall hardware system](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/overall_system.jpg)
+
+## The cloud
+
+pass
