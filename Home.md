@@ -173,3 +173,5 @@ Action:         `ThingHTTP`;<br>
 
 Then save.
 ![react](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/react_created.JPG)
+Turn on the project and press the button to turn on the green light. Covering the light sensor for a while you should receive, on your IFTTT Bot Telegram chat, this message:
+![telegram message](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/trigger.JPG)
