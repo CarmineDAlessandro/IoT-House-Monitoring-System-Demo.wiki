@@ -94,7 +94,9 @@ pin A2 | purple cable
 ![overall hardware system](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/overall_system.jpg)
 
 ## The Cloud
-One very important part of an IoT system is the Cloud. The cloud service used for this project is [ThingSpeak](https://thingspeak.com/). ThingSpeak is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud. It is possible to send data to ThingSpeak from devices, create instant visualization of live data, and send alerts. Before getting into the walkthrough, please make sure you already have an account or [create a new one](https://thingspeak.com/users/sign_up).
+One very important part of an IoT system is the Cloud. The cloud service used for this project is [ThingSpeak](https://thingspeak.com/). ThingSpeak is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud. It is possible to send data to ThingSpeak from devices, create instant visualization of live data, and send alerts.
+
+Before getting into the walkthrough, please make sure you already have an account or [create a new one](https://thingspeak.com/users/sign_up).
 
 ### Create a New Channel on ThingSpeak
 Go to "Channels" in the upper menu, then choose "My Channels" and click on "New Channel".
@@ -113,3 +115,19 @@ Click on the newly created channel and save some useful information. Notice you 
 
 ### Update the "arduino_secrets.h" file
 After you save your "Channel ID" and you "Write API Key" in the "arduino_secrets.h" file, you are able to flash and run the Arduino code of [this repository](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo). Notice how, each 20 seconds, when the green led is turned on, the information appears in the charts of the "Private View" of your channel.
+
+## The IFTTT service
+[IFTTT](https://ifttt.com/) (IF This Then That) is a platform which allows users to connect services togheter into Applets. Applets are specific things that can happen when you connect services. For example (It is not only a coincidence) it is possible to connect ThingSpeak to Telegram.
+
+If you do not already have an IFTTT account, make sure you [create a new one](https://ifttt.com/join).
+
+### Create your Applet
+To create an Applet you can browse in the menu of your profile and click on "Create", or use [this link](https://ifttt.com/create).
+
+![create applet](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/create_applet.png)
+
+In the IFTTT interface click on "This" and, among all the services, choose "Webhooks", then "Receive a web request" and name it as you prefere. Now, in the interface, click on the "That" and browse for "Telegram", connect it to your profile (if you did not yet) and then select "Send message".
+
+![telegram step](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/telegram_step.png)
+
+This is the moment you actually need Telegram correctly installed, as shown in the picture above, because the message will be sent to the IFTTT Telegram Bot. So, search the Bot with the name @IFTTT in the search bar of the application and start it.
