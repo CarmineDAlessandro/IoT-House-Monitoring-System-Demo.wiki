@@ -130,4 +130,25 @@ In the IFTTT interface click on "This" and, among all the services, choose "Webh
 
 ![telegram step](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/telegram_step.JPG)
 
-This is the moment you actually need Telegram correctly installed, as shown in the picture above, because the message will be sent to the IFTTT Telegram Bot. So, search the Bot with the name @IFTTT in the search bar of the application and start it.
+This is the moment you actually need Telegram correctly installed, as shown in the picture above, because the message will be sent to the IFTTT Telegram Bot. So, search the Bot with the name @IFTTT in the search bar of the application and start it. Write the text below in the "Message text" field and disable the web page preview. Then complete the creation of the Applet
+```
+What: {{EventName}}<br>
+When: {{OccurredAt}}<br>
+```
+## Connect ThingSpeak and IFTTT
+![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/application_schema.png)
+The only connection missing in the schema of the application is the one between ThingSpeak and IFTTT.
+
+### Get the url of your IFTTT Applet
+Before you start, make sure you have the Key to your Webhooks service. Like we have seen above for ThinkSpeak, you need this Key to communicate with your Webhook. So, in your account menu, click on "My services" and browse for "Webhooks". Once you are in the Webhook page, click on "Documentation" and your key will be displayed in big letters in front of you, togheter with the url to make a GET request: `https://maker.ifttt.com/trigger/{event_name}/with/key/{your_secret_key}`. Change `{event_name}` with the name of your event and `{your_secret_key}` with your secret key.
+
+> Make sure you do NOT share your Key with other people. If you share this information, other people may have access to your IFTTT Webhook service!
+
+Now you have the url to make the request from ThingSpeak.
+
+### Setup ThingSpeak to send a message to the IFTTT url
+In your channel home page go to "Apps" menu, then choose "ThingHTTP" and select "New ThingHTTP" to start the creation procedure. 
+
+
+
+### Make the "Lab of IoT project alert" to run at every new entry
