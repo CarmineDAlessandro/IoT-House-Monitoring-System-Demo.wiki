@@ -81,3 +81,11 @@ Arduino | Button
 pin 3 | yellow cable
 
 ![button circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/button_circuit.JPG)
+## MQ2 gas sensor circuit
+Here it is the circuit for the gas sensor. In the image the purple cable connects the sensor with the pin A5. In the project the pin A2 was used instead.
+
+Arduino | MQ2 gas sensor
+------------ | -------------
+pin A2 | purple cable
+
+![MQ2 sensor circuit](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/mq2_circuit.JPG)
