@@ -172,3 +172,4 @@ Action:         `ThingHTTP`;<br>
                 `Lab of IoT project alert`;<br>
 
 Then save.
+![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/react_created.JPG)
