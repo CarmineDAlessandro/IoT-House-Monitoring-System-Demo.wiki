@@ -124,10 +124,10 @@ If you do not already have an IFTTT account, make sure you [create a new one](ht
 ### Create your Applet
 To create an Applet you can browse in the menu of your profile and click on "Create", or use [this link](https://ifttt.com/create).
 
-![create applet](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/create_applet.png)
+![create applet](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/create_applet.JPG)
 
 In the IFTTT interface click on "This" and, among all the services, choose "Webhooks", then "Receive a web request" and name it as you prefere. Now, in the interface, click on the "That" and browse for "Telegram", connect it to your profile (if you did not yet) and then select "Send message".
 
-![telegram step](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/telegram_step.png)
+![telegram step](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/telegram_step.JPG)
 
 This is the moment you actually need Telegram correctly installed, as shown in the picture above, because the message will be sent to the IFTTT Telegram Bot. So, search the Bot with the name @IFTTT in the search bar of the application and start it.
