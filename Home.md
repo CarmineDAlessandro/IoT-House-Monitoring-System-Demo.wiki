@@ -1,11 +1,11 @@
 This project was made for the class of Laboratory of IoT. The official material of the class was the Arduino Uno Wifi Rev2 board and other sensors and actuators. The project is made by 2 main parts: the board and the cloud. In this document there will be first a description of the functionalities offered by the system to the end user, then a practical guide about the implementation of the project.
 
 # How the system works
-The board has 3 sensors monitoring 4 environmental parameters (humidity, temperature, light, gas), 3 actuators (display, 2 LEDs) and 1 button. The system automatically collects the data from the environment and displays it while the 2 LEDs are turned off. It is possible to press the button for a short amount of time to turn on the leds.
+The board has 3 sensors monitoring 4 environmental parameters (humidity, temperature, light, gas), 3 actuators (display, 2 LEDs) and 1 button. The system automatically collects the data from the environment and displays it while the 2 LEDs are turned on or off.
 ### Wait mode - The user is at home
-If the red LED turns on while the green is turned off, the system is in wait mode. In this mode it is not sending data to the cloud because the user is at home, so there is no need for monitoring. To activate the monitoring mode press and hold the button for 3 seconds.
+If the red LED is turned on while the green is turned off, the system is in wait mode. In this mode it is not sending data to the cloud because the user is at home, so there is no need for monitoring. To activate the monitoring mode press the button.
 ### Monitoring mode - The user is away
-If the green LED turns on while the red is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode pressing and holding the button for 3 seconds.
+If the green LED is turned on while the red is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode pressing the button.
 ### Alerts
 If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
 ![Diagram](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/state_diagram.png)
@@ -27,7 +27,7 @@ If you want to do the project in the same way I did it, make sure you have:
 - 1 Breadboard
 - 1 DHT22 sensor
 - 1 Light sensor LDR
-- 1 Gas sensor
+- 1 Gas sensor MQ2
 - 1 red LED
 - 1 green LED
 - 2 220 Ohm resistors
@@ -38,7 +38,7 @@ If you want to do the project in the same way I did it, make sure you have:
 - [Arduino IDE](https://www.arduino.cc/en/main/software) correctly installed
 
 ## LED circuit
-The image below shows how to make the circuit for a led. It is necessary to make 2 different circuits like this one for the 2 LEDs. Connect the green led to the pin 8 and the red led to the pin 9.
+The image below shows how to make the circuit for a led. It is necessary to make 2 different circuits for the 2 LEDs. Connect the green led to the pin 8 and the red led to the pin 9.
 
 Arduino | green LED
 ------------ | -------------
