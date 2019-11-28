@@ -147,8 +147,8 @@ Before you start, make sure you have the Key to your Webhooks service. Like we h
 Now you have the url to make the request from ThingSpeak.
 
 ### Setup ThingSpeak to send a message to the IFTTT url
-In your channel home page go to "Apps" menu, then choose "ThingHTTP" and select "New ThingHTTP" to start the creation procedure. 
+In your channel home page go to "Apps" menu, then choose "ThingHTTP" and select "New ThingHTTP" to start the creation procedure. In "name" field, write the name of your ThingHTTP request (in my case "Lab of IoT project alert") and in "URL" write the url of your Webhook you created in the previous paragraph. Then save.
 
-
+![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/thinghttp_created.JPG)
 
 ### Make the "Lab of IoT project alert" to run at every new entry
