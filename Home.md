@@ -93,6 +93,23 @@ pin A2 | purple cable
 ### Overall hardware system
 ![overall hardware system](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/overall_system.jpg)
 
-## The cloud
+## The Cloud
+One very important part of an IoT system is the Cloud. The cloud service used for this project is [ThingSpeak](https://thingspeak.com/). ThingSpeak is an IoT analytics platform service that allows you to aggregate, visualize, and analyze live data streams in the cloud. It is possible to send data to ThingSpeak from devices, create instant visualization of live data, and send alerts. Before getting into the walkthrough, please make sure you already have an account or [create a new one](https://thingspeak.com/users/sign_up).
 
-pass
+### Create a New Channel on ThingSpeak
+Go to "Channels" in the upper menu, then choose "My Channels" and click on "New Channel".
+
+![create new channel](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/new_channel.png)
+
+Then, fill the fields like in the picture and click on "Save Channel" at the end of the page.
+
+![save channel](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/save_channel.png)
+
+Click on the newly created channel and save some useful information. Notice you have 4 views on your data but they are empty. Before sending data to the Cloud you need to save some secret parameters you will put in the "arduino_secrets.h" file. So, open your channel (if you did not), go on API Keys and copy the "Write API Key" and your "Channel ID". In the picture below they are marked as red.
+
+> Make sure you do NOT share this information with other people. If you share this information, other people may have access to your private channel!
+
+![api info](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/api_info.png)
+
+### Update the "arduino_secrets.h" file
+After you save your "Channel ID" and you "Write API Key" in the "arduino_secrets.h" file, you are able to flash and run the Arduino code of [this repository](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo). Notice how, each 20 seconds, when the green led is turned on, the information appears in the charts of the "Private View" of your channel.
