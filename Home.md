@@ -150,7 +150,7 @@ Now you have the url to make the request from ThingSpeak.
 ### Setup ThingSpeak to send a message to the IFTTT url
 Go to the "Apps" menu, then choose "ThingHTTP" and select "New ThingHTTP" to start the creation procedure. In "name" field, write the name of your ThingHTTP request (in my case "Lab of IoT project alert") and in "URL" write the url of your Webhook you created in the previous paragraph. Then save.
 
-![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/thinghttp_created.JPG)
+![thinghttp](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/thinghttp_created.JPG)
 
 ### Make the "Lab of IoT project alert" to run at every new entry
 Go to the "Apps" menu, then choose "React" and select "New React". Then fill the fields. Here it is shown the procedure to create a reaction to a too low light value. It is possible to create different reactions to diffent conditions. The procedure is detailed, here there is an overview with the correct setup. Ignore the values not reported.
@@ -172,4 +172,4 @@ Action:         `ThingHTTP`;<br>
                 `Lab of IoT project alert`;<br>
 
 Then save.
-![Application schema](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/react_created.JPG)
+![react](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/react_created.JPG)
