@@ -7,7 +7,7 @@ If the red LED is turned on while the green one is turned off, the system is in 
 ### Monitoring mode - The user is away
 If the green LED is turned on while the red one is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode by pressing the button.
 ### Alerts
-If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
+If the system is in monitoring mode and something suspicious happens, it will send a message to the user using a Telegram Bot.
 ![Diagram](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/state_diagram.png)
 # Technologies involved
 The system is made by 2 main parts: the board and the cloud. More in detail you need:
@@ -107,14 +107,14 @@ Then, fill the fields like in the picture and click on "Save Channel" at the end
 
 ![save channel](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/save_channel.png)
 
+### Update the "arduino_secrets.h" file
 Click on the newly created channel and save some useful information. Notice you have 4 views on your data but they are empty. Before sending data to the Cloud you need to save some secret parameters you will put in the "arduino_secrets.h" file. So, open your channel (if you did not), go on API Keys and copy the "Write API Key" and your "Channel ID". In the picture below they are marked as red.
 
 > Make sure you do NOT share this information with other people. If you share this information, other people may have access to your private channel!
 
 ![api info](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/api_info.png)
 
-### Update the "arduino_secrets.h" file
-After you save your "Channel ID" and you "Write API Key" in the "arduino_secrets.h" file, you are able to flash and run the Arduino code of [this repository](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo). Notice how, each 20 seconds, when the green led is turned on, the information appears in the charts of the "Private View" of your channel.
+After you save your "Channel ID" and your "Write API Key" in the "arduino_secrets.h" file, you are able to flash and run the Arduino code of [this repository](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo). Notice how, each 20 seconds, when the green led is turned on, the information appears in the charts of the "Private View" of your channel.
 
 ## The IFTTT service
 [IFTTT](https://ifttt.com/) (IF This Then That) is a platform which allows users to connect services togheter into Applets. Applets are specific things that can happen when you connect services. For example (It is not only a coincidence) it is possible to connect ThingSpeak to Telegram.
