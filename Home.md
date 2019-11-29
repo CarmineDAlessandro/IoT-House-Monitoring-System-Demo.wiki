@@ -3,9 +3,9 @@ This project was made for the class of Laboratory of IoT. The official material 
 # How the system works
 The board has 3 sensors monitoring 4 environmental parameters (humidity, temperature, light, gas), 3 actuators (display, 2 LEDs) and 1 button. The system automatically collects the data from the environment and displays it while the 2 LEDs are turned on or off.
 ### Wait mode - The user is at home
-If the red LED is turned on while the green is turned off, the system is in wait mode. In this mode it is not sending data to the cloud because the user is at home, so there is no need for monitoring. To activate the monitoring mode press the button.
+If the red LED is turned on while the green one is turned off, the system is in wait mode. In this mode it is not sending data to the cloud because the user is at home, so there is no need for monitoring. To activate the monitoring mode press the button.
 ### Monitoring mode - The user is away
-If the green LED is turned on while the red is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode pressing the button.
+If the green LED is turned on while the red one is turned off, the system is in monitoring mode. In this mode it is actively sending data to the cloud because the user is not at home, so there is actual need for environment monitoring. It is possible to de-activate the monitoring mode by pressing the button.
 ### Alerts
 If the system is in monitoring mode and something suspicious happens, the system will send a message to the user using a Telegram Bot.
 ![Diagram](https://github.com/CarmineDAlessandro/IoT-House-Monitoring-System-Demo/wiki/state_diagram.png)
